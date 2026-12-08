@@ -173,8 +173,9 @@ def bullets(items, marker="\u00bb", col=BLUE):
 
 
 def marker_ok(msg):
+    mark = ok("\u2714")
     for part in wrap(msg, term_width() - 6):
-        print(f"  {ok('\u2714')} {part}")
+        print(f"  {mark} {part}")
 
 
 def marker_warn(msg):
@@ -183,8 +184,9 @@ def marker_warn(msg):
 
 
 def marker_err(msg):
+    mark = danger("\u2718")
     for part in wrap(msg, term_width() - 6):
-        print(f"  {danger('\u2718')} {part}")
+        print(f"  {mark} {part}")
 
 
 def note(msg):
