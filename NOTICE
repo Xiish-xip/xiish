@@ -1,0 +1,8 @@
+NOTICE
+
+xiish code is licensed under the MIT License (see LICENSE).
+
+xiish_lib/data/sites.json and sites-meta.json contain a hostname-to-display-name
+dataset derived from Wikidata's official-website (P856) statements, which are
+CC0, plus curated display names. The dataset is provided for local network
+traffic labeling and is not a directory of credentials or private data.

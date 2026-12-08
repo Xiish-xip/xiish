@@ -175,4 +175,5 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for conventions.
 
 ## License
 
-MIT. See [`LICENSE`](LICENSE).
+MIT. See [`LICENSE`](LICENSE). The bundled site-name dataset is derived from
+CC0 Wikidata data; see [`NOTICE`](NOTICE).
