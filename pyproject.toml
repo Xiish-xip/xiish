@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xiish"
+version = "0.6.0"
+description = "Portable Linux & NetHunter command center"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Xiish contributors" }]
+keywords = ["linux", "nethunter", "cli", "security", "networking"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Networking",
+  "Topic :: System :: Systems Administration",
+]
+dependencies = []
+
+[project.scripts]
+xiish = "xiish_lib.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/Xiish-xip/xiish"
+
+[tool.setuptools]
+packages = ["xiish_lib", "xiish_lib.core", "xiish_lib.modules", "xiish_lib.ui", "xiish_lib.data"]
+
+[tool.setuptools.package-data]
+"xiish_lib.data" = ["*.json"]

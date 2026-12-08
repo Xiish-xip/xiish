@@ -1,0 +1,5 @@
+#!/bin/sh
+# xiish — portable Linux & NetHunter command center (works from any directory, incl. via symlink)
+SELF=$(readlink -f "$0" 2>/dev/null || echo "$0")
+DIR=$(CDPATH= cd -- "$(dirname -- "$SELF")" && pwd)
+exec python3 "$DIR/xiish_lib/__main__.py" "$@"

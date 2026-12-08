@@ -1,0 +1,41 @@
+# runtime data and local artifacts
+logs/
+sessions/
+typescript
+*.log
+*.pcap
+*.cap
+*.snar
+report-*.md
+sites-*.txt
+wifi-scan-*.csv
+devices-*.csv
+portal-*.conf
+portal-*.html
+portal-*.py
+
+# user data
+.xiish/
+config.json
+state.json
+wifi-scan-last.json
+*.progress
+*.pid
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.coverage
+
+# editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

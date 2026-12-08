@@ -1,0 +1,24 @@
+ART = [
+    "\u2588\u2588\u2557  \u2588\u2588\u2557\u2588\u2588\u2557\u2588\u2588\u2557\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2557  \u2588\u2588\u2557",
+    "\u2588\u2588\u2551 \u2588\u2588\u2554\u255d\u2588\u2588\u2551\u2588\u2588\u2551\u2588\u2588\u2554\u255d\u2588\u2588\u2554\u255d\u2588\u2588\u2554\u255d\u2588\u2588\u2554\u255d\u2588\u2588\u2551  \u2588\u2588\u2551",
+    "\u2588\u2588\u2588\u2588\u2588\u2557 \u2588\u2588\u2551\u2588\u2588\u2551\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557",
+    "\u2588\u2588\u2554\u2588\u2588\u2557 \u2588\u2588\u2551\u2588\u2588\u2551\u2588\u2588\u2554\u255d\u2588\u2588\u2554\u255d\u2588\u2588\u2554\u255d\u2588\u2588\u2554\u255d\u2588\u2588\u2554\u255d\u2588\u2588\u2551  \u2588\u2588\u2551",
+    "\u2588\u2588\u2551  \u2588\u2588\u2557\u2588\u2588\u2557\u2588\u2588\u2557\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2557  \u2588\u2588\u2557",
+    "\u255a\u255d  \u255a\u255d\u255a\u255d\u255a\u255d\u255a\u255d\u255a\u255d\u255a\u255d\u255a\u255d\u255a\u255d\u255a\u255d\u255a\u255d\u255a\u255d\u255a\u255d",
+]
+
+
+def render_banner(version):
+    from ..ui.colors import CYAN, BLUE, ORANGE, GRAY, BOLD, RESET, MAGENTA
+    from ..ui.render import term_width, truncate, eol
+    w = term_width()
+    if w >= 66:
+        colors = [BOLD + MAGENTA, CYAN, BOLD + CYAN, BLUE, ORANGE, GRAY]
+        for i, line in enumerate(ART):
+            print(colors[i] + line + RESET + eol())
+        print(BOLD + GRAY + "  " + "\u2500" * 44 + " v" + str(version) + "  " + RESET + eol())
+    else:
+        print(truncate(BOLD + CYAN + "XIISH" + RESET + BOLD + GRAY +
+                       "  v" + str(version) + "  \u00b7  Linux Command Center" + RESET, w) + eol())
+    print(truncate(GRAY + "  Linux & NetHunter Command Center  \u00b7  [B]ack [H]ome [Q]uit" + RESET, w) + eol())
+    print()
